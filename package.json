@@ -1,0 +1,34 @@
+{
+  "name": "antrian-spmb-smeksapur",
+  "version": "1.0.0",
+  "description": "Aplikasi Desktop Antrian Layanan SPMB SMKN 1 Purwoasri",
+  "main": "main.js",
+  "scripts": {
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "id.sch.smkn1purwoasri.spmb.desktop",
+    "productName": "Antrian SPMB Smeksapur",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "icon.ico",
+      "artifactName": "Antrian-SPMB-Smeksapur.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Antrian SPMB Smeksapur"
+    }
+  }
+}
